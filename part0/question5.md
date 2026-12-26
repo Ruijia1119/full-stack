@@ -22,8 +22,8 @@ sequenceDiagram
 
     browser->>server: GET https://studies.cs.helsinki.fi/exampleapp/data.json
     activate server
-    server-->>browser: Updated JSON data including the new note
+    server-->>browser: JSON data containing the existing notes
     deactivate server
 
-    Note right of browser: The browser executes the callback function that renders updated notes
+    Note right of browser: The browser executes the callback function that renders the notes
 ```
