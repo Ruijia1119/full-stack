@@ -6,7 +6,7 @@ sequenceDiagram
     browser->>server: POST https://studies.cs.helsinki.fi/exampleapp/new_note
     activate server
     Note right of server: The server creates a new note and adds it to the notes array
-    server-->>browser: 302 Found, redirect to /exampleapp/notes
+    server-->>browser: 302 Found
     deactivate server
 
     browser->>server: GET https://studies.cs.helsinki.fi/exampleapp/notes
